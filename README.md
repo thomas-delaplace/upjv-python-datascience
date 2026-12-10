@@ -1,6 +1,6 @@
 # Python & Data Science — UPJV Amiens
 
-**Étudiant·e :** Coralie Desliens
+**Étudiant·e :** Thomas Delaplace
 **Formation :** L3 Économie
 **Année :** 2026-2027
 
